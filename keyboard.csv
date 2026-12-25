@@ -1,0 +1,8 @@
+"Qty","Value","Footprint"
+"1","RaspberryPi_Pico","Module:RaspberryPi_Pico_Common_THT"
+"89","1N4148","Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+"2","LED","LED_THT:LED_D5.0mm_Horizontal_O1.27mm_Z9.0mm"
+"2","4.7k","Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical"
+"3","MX_stab","PCM_marbastlib-mx:STAB_MX_2u"
+"2","MX_stab","PCM_marbastlib-mx:STAB_MX_3u"
+"89","SW_Push","PCM_marbastlib-mx:SW_MX_1u"

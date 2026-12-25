@@ -1,8 +1,8 @@
 ---
-title: "Keyboard"
-github: "https://github.com/UserName155a/Keyboard/"
-description: "A project for Hack Club Uplink"
-created_at: "2026-12-24"
+Title: "Keyboard"
+Github: "https://github.com/UserName155a/Keyboard/"
+Description: "A project for Hack Club Uplink"
+Created_at: "2026-12-24"
 ---
 
 # Dec 24th: Setup

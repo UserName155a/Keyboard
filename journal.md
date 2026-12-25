@@ -20,3 +20,11 @@ Took way too long trying to stagger the keys correctly
 <image src="src/images/sch.png" alt="Image of my schematics">
 
 **Total time spent: ~4h**
+
+# Dec 25th: PCB
+
+Took a while until I found out I could just align the diodes and switches to do them really fast
+
+<image src="src/images/PCB.png" alt="Image of my PCB">
+
+**Total time spent: ~4h**

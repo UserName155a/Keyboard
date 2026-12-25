@@ -27,4 +27,4 @@ Took a while until I found out I could just align the diodes and switches to do 
 
 <image src="src/images/PCB.png" alt="Image of my PCB">
 
-**Total time spent: ~4h**
+**Total time spent: ~5h**

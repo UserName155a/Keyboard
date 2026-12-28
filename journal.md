@@ -28,3 +28,11 @@ Took a while until I found out I could just align the diodes and switches to do 
 <image src="src/images/PCB.png" alt="Image of my PCB">
 
 **Total time spent: ~5h**
+
+# Dec 25th: Case
+
+This one took why too long waiting for my laptop to calculate everything when extruding and such. Restarted a few times as I didn't understand why the .step files aren't loading, turns out you need to wait, the notification didn't pop out, so I didn't know. 
+
+<image src="src/images/KeyboardCase.png" alt="Image of my case">
+
+**Total time spent: ~9(?)h**

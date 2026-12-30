@@ -33,6 +33,16 @@ Took a while until I found out I could just align the diodes and switches to do 
 
 This one took why too long waiting for my laptop to calculate everything when extruding and such. Restarted a few times as I didn't understand why the .step files aren't loading, turns out you need to wait, the notification didn't pop out, so I didn't know. 
 
+Also redid the layout so its ortholinear rather than horizontal staggered.
+
 <image src="src/images/KeyboardCase.png" alt="Image of my case">
 
 **Total time spent: ~9(?)h**
+
+# Dec 29th: Firmware
+
+This one was so much easier than the previous, just tedious.
+
+<image src="src/images/Code.png" alt="Image of my code">
+
+**Total time spent: ~2h**

@@ -1,5 +1,7 @@
 # Keyboard project
 
+P.S. This is discontinued as the program I made this for had a really strict budget and this blows over it due to the irregularity of my layout that I can't order pre made kits, which are much cheaper than finding 84 1u, 3 2u, and 2 3u seperately.
+
 ## What I have learned:
 
 * I improved my skills with designing PCBs 
